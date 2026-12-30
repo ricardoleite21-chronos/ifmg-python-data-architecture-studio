@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+*.sqlite
+*.sqlite-*
+dist/
+build/
+*.egg-info/
+outputs/
