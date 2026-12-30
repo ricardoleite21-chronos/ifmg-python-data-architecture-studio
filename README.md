@@ -5,8 +5,8 @@
 ![Python 3.12 testado](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![PyQt5](https://img.shields.io/badge/PyQt5-Interface%20Desktop-41CD52?logo=qt&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-Auditoria-003B57?logo=sqlite&logoColor=white)
-![Testes locais](https://img.shields.io/badge/Testes%20locais-131%2F131-169B72)
-![Cobertura](https://img.shields.io/badge/Cobertura%20local-94%25-169B72)
+![Testes locais](https://img.shields.io/badge/Testes%20locais-140%2F140-169B72)
+![Cobertura](https://img.shields.io/badge/Cobertura%20local-100%25-169B72)
 ![Dados](https://img.shields.io/badge/Dados-100%25%20sint%C3%A9ticos-64748B)
 ![Curso](https://img.shields.io/badge/IFMG-Python%20Avan%C3%A7ado%20%7C%2040h-087E79)
 
@@ -147,12 +147,12 @@ A taxa de aprovação refere-se exclusivamente aos **dados artificiais** do exem
 
 ```bash
 python -m pip install -r requirements-dev.txt
-QT_QPA_PLATFORM=offscreen python -m pytest -q --cov=studio --cov-report=term-missing
+QT_QPA_PLATFORM=offscreen python -m pytest -q --cov=studio --cov-report=term-missing --cov-fail-under=100
 ```
 
 No PowerShell, antes do teste, execute `$env:QT_QPA_PLATFORM="offscreen"`. Os testes incluem validação de funções do domínio, integridade de contratos, casos negativos, integração de exportação e SQLite, interações Qt e execução real do módulo `python -m studio` em modo smoke-test.
 
-**131/131 aprovados (100%); cobertura de instruções 94%**, medida em Linux/Python 3.12.16. Confira o [relatório de validação](docs/VALIDACAO.md) e [resultados de demonstração](examples/resultados/). GitHub Actions foi configurado, não executado remotamente; Windows nativo e homologação em Databricks não foram realizados.
+**140/140 aprovados (100%); cobertura de instruções 100% (895/895)**, medida em Linux/Python 3.12.16 em 30/12/2026. A suíte original de 131 testes foi ampliada com [nove casos de regressão](tests/test_edge_cases.py) para interações Qt, erros de entrada e exportação, contratos e execução do módulo. Confira o [relatório original da versão 1.0](docs/VALIDACAO.md) e os [resultados de demonstração](examples/resultados/). O [GitHub Actions](../../actions) exige 100% de cobertura em Linux e Windows, mas a execução remota ainda não foi confirmada. Windows nativo e homologação em Databricks permanecem pendentes. Cobertura de instruções não equivale à cobertura integral de caminhos ou à homologação em produção.
 
 ## Relação com a formação IFMG
 
