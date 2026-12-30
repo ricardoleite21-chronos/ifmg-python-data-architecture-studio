@@ -1,0 +1,17 @@
+[
+  {
+    "curso_id": "C001",
+    "nome": "Dados",
+    "carga_horaria": "1200"
+  },
+  {
+    "curso_id": "C002",
+    "nome": "Informática",
+    "carga_horaria": "1000"
+  },
+  {
+    "curso_id": "C003",
+    "nome": "Administração",
+    "carga_horaria": "800"
+  }
+]

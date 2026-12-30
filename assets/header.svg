@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+ <defs><linearGradient id="g"><stop stop-color="#0c1527"/><stop offset="1" stop-color="#16334b"/></linearGradient></defs>
+ <rect width="1280" height="300" rx="22" fill="url(#g)"/>
+ <g fill="none" stroke="#416d80" stroke-width="2"><path d="M830 82 H934 V150 H1038 V220 H1142"/><path d="M830 220 H934 V150 H1038 V82 H1142"/></g>
+ <g stroke-width="2"><rect x="806" y="58" width="48" height="48" rx="8" fill="#473222" stroke="#cf8a54"/><rect x="910" y="126" width="48" height="48" rx="8" fill="#253f55" stroke="#9ab2c9"/><rect x="1014" y="58" width="48" height="48" rx="8" fill="#544723" stroke="#e5bd51"/><rect x="1014" y="196" width="48" height="48" rx="8" fill="#544723" stroke="#e5bd51"/><rect x="1118" y="196" width="48" height="48" rx="8" fill="#164c49" stroke="#65d5bc"/></g>
+ <g font-family="Arial,sans-serif"><text x="46" y="64" fill="#65d5bc" font-size="18" font-weight="bold" letter-spacing="2">IFMG • PYTHON AVANÇADO • LABORATÓRIO AUTORAL</text><text x="46" y="125" fill="#f5f8fe" font-size="47" font-weight="bold">Data Architecture</text><text x="46" y="180" fill="#f5f8fe" font-size="47" font-weight="bold">&amp; Contract Studio</text><text x="48" y="230" fill="#a9bdd3" font-size="22">Arquitetura visual · Contratos · Qualidade · Impacto</text><text x="48" y="261" fill="#65d5bc" font-size="14">PYTHON / POO / PYQT5 / MEDALLION / SQLITE</text></g>
+</svg>

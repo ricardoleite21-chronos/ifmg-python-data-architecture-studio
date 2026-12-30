@@ -1,0 +1,70 @@
+{
+  "origem": "b_matriculas",
+  "total": 5,
+  "criticos": 2,
+  "gold": 2,
+  "consumo": 2,
+  "detalhes": [
+    {
+      "id": "s_matriculas",
+      "label": "Matrículas tratadas",
+      "stage": "Silver",
+      "criticality": "Alta",
+      "distance": 1,
+      "path": [
+        "b_matriculas",
+        "s_matriculas"
+      ]
+    },
+    {
+      "id": "g_captacao",
+      "label": "Indicador de captação",
+      "stage": "Gold",
+      "criticality": "Crítica",
+      "distance": 2,
+      "path": [
+        "b_matriculas",
+        "s_matriculas",
+        "g_captacao"
+      ]
+    },
+    {
+      "id": "g_permanencia",
+      "label": "Indicador de permanência",
+      "stage": "Gold",
+      "criticality": "Alta",
+      "distance": 2,
+      "path": [
+        "b_matriculas",
+        "s_matriculas",
+        "g_permanencia"
+      ]
+    },
+    {
+      "id": "d_coordenacao",
+      "label": "Painel de coordenação",
+      "stage": "Consumo",
+      "criticality": "Alta",
+      "distance": 3,
+      "path": [
+        "b_matriculas",
+        "s_matriculas",
+        "g_captacao",
+        "d_coordenacao"
+      ]
+    },
+    {
+      "id": "d_executivo",
+      "label": "Painel executivo",
+      "stage": "Consumo",
+      "criticality": "Crítica",
+      "distance": 3,
+      "path": [
+        "b_matriculas",
+        "s_matriculas",
+        "g_captacao",
+        "d_executivo"
+      ]
+    }
+  ]
+}

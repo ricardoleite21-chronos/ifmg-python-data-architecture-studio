@@ -1,0 +1,12 @@
+row,field,code,severity,message
+1,matricula_id,DUPLICATE,erro,Valor repetido no lote.
+5,curso_id,REFERENCE,erro,Chave não localizada na referência.
+9,unidade_id,REFERENCE,erro,Chave não localizada na referência.
+16,data_matricula,TYPE,erro,Tipo incompatível.
+22,valor,RANGE,erro,Valor fora dos limites.
+31,status,ALLOWED,erro,Valor não permitido.
+41,matricula_id,DUPLICATE,erro,Valor repetido no lote.
+52,bolsa,TYPE,erro,Tipo incompatível.
+60,curso_id,REQUIRED,erro,Valor obrigatório ausente.
+71,valor,TYPE,erro,Tipo incompatível.
+100,matricula_id,PATTERN,erro,Formato inválido.

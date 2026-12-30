@@ -1,0 +1,11 @@
+{
+  "contrato": "contrato_cursos_v1",
+  "total": 3,
+  "aprovados": 3,
+  "quarentena": 0,
+  "taxa_aprovacao": 100.0,
+  "erros": 0,
+  "avisos": 0,
+  "status": "APROVADO",
+  "por_regra": {}
+}

@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "name": "Entrega de indicadores acadêmicos",
+  "nodes": [
+    {
+      "id": "b_matriculas",
+      "label": "Matrículas",
+      "stage": "Bronze",
+      "criticality": "Alta",
+      "x": 40,
+      "y": 100
+    },
+    {
+      "id": "b_cursos",
+      "label": "Cursos",
+      "stage": "Bronze",
+      "criticality": "Média",
+      "x": 40,
+      "y": 220
+    },
+    {
+      "id": "b_unidades",
+      "label": "Unidades",
+      "stage": "Bronze",
+      "criticality": "Média",
+      "x": 40,
+      "y": 340
+    },
+    {
+      "id": "s_matriculas",
+      "label": "Matrículas tratadas",
+      "stage": "Silver",
+      "criticality": "Alta",
+      "x": 285,
+      "y": 100
+    },
+    {
+      "id": "s_cursos",
+      "label": "Cursos validados",
+      "stage": "Silver",
+      "criticality": "Média",
+      "x": 285,
+      "y": 220
+    },
+    {
+      "id": "s_unidades",
+      "label": "Unidades validadas",
+      "stage": "Silver",
+      "criticality": "Média",
+      "x": 285,
+      "y": 340
+    },
+    {
+      "id": "g_captacao",
+      "label": "Indicador de captação",
+      "stage": "Gold",
+      "criticality": "Crítica",
+      "x": 530,
+      "y": 100
+    },
+    {
+      "id": "g_permanencia",
+      "label": "Indicador de permanência",
+      "stage": "Gold",
+      "criticality": "Alta",
+      "x": 530,
+      "y": 220
+    },
+    {
+      "id": "g_oferta",
+      "label": "Oferta acadêmica",
+      "stage": "Gold",
+      "criticality": "Alta",
+      "x": 530,
+      "y": 340
+    },
+    {
+      "id": "d_executivo",
+      "label": "Painel executivo",
+      "stage": "Consumo",
+      "criticality": "Crítica",
+      "x": 775,
+      "y": 100
+    },
+    {
+      "id": "d_coordenacao",
+      "label": "Painel de coordenação",
+      "stage": "Consumo",
+      "criticality": "Alta",
+      "x": 775,
+      "y": 220
+    },
+    {
+      "id": "d_oferta",
+      "label": "Painel de oferta",
+      "stage": "Consumo",
+      "criticality": "Média",
+      "x": 775,
+      "y": 340
+    }
+  ],
+  "edges": [
+    {
+      "source": "b_cursos",
+      "target": "s_cursos"
+    },
+    {
+      "source": "b_matriculas",
+      "target": "s_matriculas"
+    },
+    {
+      "source": "b_unidades",
+      "target": "s_unidades"
+    },
+    {
+      "source": "g_captacao",
+      "target": "d_coordenacao"
+    },
+    {
+      "source": "g_captacao",
+      "target": "d_executivo"
+    },
+    {
+      "source": "g_oferta",
+      "target": "d_oferta"
+    },
+    {
+      "source": "g_permanencia",
+      "target": "d_coordenacao"
+    },
+    {
+      "source": "g_permanencia",
+      "target": "d_executivo"
+    },
+    {
+      "source": "s_cursos",
+      "target": "g_captacao"
+    },
+    {
+      "source": "s_cursos",
+      "target": "g_oferta"
+    },
+    {
+      "source": "s_matriculas",
+      "target": "g_captacao"
+    },
+    {
+      "source": "s_matriculas",
+      "target": "g_permanencia"
+    },
+    {
+      "source": "s_unidades",
+      "target": "g_oferta"
+    },
+    {
+      "source": "s_unidades",
+      "target": "g_permanencia"
+    }
+  ],
+  "contracts": {
+    "b_matriculas": {
+      "name": "contrato_matriculas_v1",
+      "fields": [
+        {
+          "name": "matricula_id",
+          "type": "string",
+          "required": true,
+          "unique": true,
+          "pattern": "M[0-9]{4}"
+        },
+        {
+          "name": "curso_id",
+          "type": "string",
+          "required": true,
+          "unique": false,
+          "reference": "cursos"
+        },
+        {
+          "name": "unidade_id",
+          "type": "string",
+          "required": true,
+          "unique": false,
+          "reference": "unidades"
+        },
+        {
+          "name": "data_matricula",
+          "type": "date",
+          "required": true,
+          "unique": false
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "required": true,
+          "unique": false,
+          "allowed": [
+            "ATIVA",
+            "CANCELADA",
+            "CONCLUIDA"
+          ]
+        },
+        {
+          "name": "valor",
+          "type": "number",
+          "required": true,
+          "unique": false,
+          "minimum": 0,
+          "maximum": 20000
+        },
+        {
+          "name": "bolsa",
+          "type": "boolean",
+          "required": true,
+          "unique": false
+        }
+      ],
+      "extra_columns": "reject"
+    },
+    "b_cursos": {
+      "name": "contrato_cursos_v1",
+      "fields": [
+        {
+          "name": "curso_id",
+          "type": "string",
+          "required": true,
+          "unique": true,
+          "pattern": "C[0-9]{3}"
+        },
+        {
+          "name": "nome",
+          "type": "string",
+          "required": true,
+          "unique": false
+        },
+        {
+          "name": "carga_horaria",
+          "type": "integer",
+          "required": true,
+          "unique": false,
+          "minimum": 1
+        }
+      ],
+      "extra_columns": "reject"
+    },
+    "b_unidades": {
+      "name": "contrato_unidades_v1",
+      "fields": [
+        {
+          "name": "unidade_id",
+          "type": "string",
+          "required": true,
+          "unique": true,
+          "pattern": "U[0-9]{3}"
+        },
+        {
+          "name": "nome",
+          "type": "string",
+          "required": true,
+          "unique": false
+        },
+        {
+          "name": "uf",
+          "type": "string",
+          "required": true,
+          "unique": false,
+          "pattern": "[A-Z]{2}"
+        }
+      ],
+      "extra_columns": "reject"
+    }
+  }
+}

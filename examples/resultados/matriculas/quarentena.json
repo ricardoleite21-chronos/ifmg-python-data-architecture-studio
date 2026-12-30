@@ -1,0 +1,167 @@
+[
+  {
+    "linha": 1,
+    "dados": {
+      "matricula_id": "M0001",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "510",
+      "bolsa": "false"
+    },
+    "motivos": [
+      "DUPLICATE"
+    ]
+  },
+  {
+    "linha": 5,
+    "dados": {
+      "matricula_id": "M0005",
+      "curso_id": "C999",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "550",
+      "bolsa": "false"
+    },
+    "motivos": [
+      "REFERENCE"
+    ]
+  },
+  {
+    "linha": 9,
+    "dados": {
+      "matricula_id": "M0009",
+      "curso_id": "C001",
+      "unidade_id": "U999",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "590",
+      "bolsa": "true"
+    },
+    "motivos": [
+      "REFERENCE"
+    ]
+  },
+  {
+    "linha": 16,
+    "dados": {
+      "matricula_id": "M0016",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-02-30",
+      "status": "ATIVA",
+      "valor": "660",
+      "bolsa": "false"
+    },
+    "motivos": [
+      "TYPE"
+    ]
+  },
+  {
+    "linha": 22,
+    "dados": {
+      "matricula_id": "M0022",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "-10",
+      "bolsa": "false"
+    },
+    "motivos": [
+      "RANGE"
+    ]
+  },
+  {
+    "linha": 31,
+    "dados": {
+      "matricula_id": "M0031",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "INDEFINIDO",
+      "valor": "810",
+      "bolsa": "false"
+    },
+    "motivos": [
+      "ALLOWED"
+    ]
+  },
+  {
+    "linha": 41,
+    "dados": {
+      "matricula_id": "M0001",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "910",
+      "bolsa": "false"
+    },
+    "motivos": [
+      "DUPLICATE"
+    ]
+  },
+  {
+    "linha": 52,
+    "dados": {
+      "matricula_id": "M0052",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1020",
+      "bolsa": "talvez"
+    },
+    "motivos": [
+      "TYPE"
+    ]
+  },
+  {
+    "linha": 60,
+    "dados": {
+      "matricula_id": "M0060",
+      "curso_id": "",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1100",
+      "bolsa": "true"
+    },
+    "motivos": [
+      "REQUIRED"
+    ]
+  },
+  {
+    "linha": 71,
+    "dados": {
+      "matricula_id": "M0071",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "indefinido",
+      "bolsa": "false"
+    },
+    "motivos": [
+      "TYPE"
+    ]
+  },
+  {
+    "linha": 100,
+    "dados": {
+      "matricula_id": "ERRADO",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1500",
+      "bolsa": "false"
+    },
+    "motivos": [
+      "PATTERN"
+    ]
+  }
+]

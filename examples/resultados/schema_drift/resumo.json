@@ -1,0 +1,20 @@
+{
+  "contrato": "contrato_matriculas_v1",
+  "total": 120,
+  "aprovados": 0,
+  "quarentena": 120,
+  "taxa_aprovacao": 0.0,
+  "erros": 12,
+  "avisos": 0,
+  "status": "BLOQUEADO",
+  "por_regra": {
+    "ALLOWED": 1,
+    "DUPLICATE": 2,
+    "PATTERN": 1,
+    "RANGE": 1,
+    "REFERENCE": 2,
+    "REQUIRED": 1,
+    "SCHEMA_EXTRA": 1,
+    "TYPE": 3
+  }
+}

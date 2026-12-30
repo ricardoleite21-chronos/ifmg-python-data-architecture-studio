@@ -1,0 +1,1933 @@
+[
+  {
+    "linha": 1,
+    "dados": {
+      "matricula_id": "M0001",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "510",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "DUPLICATE"
+    ]
+  },
+  {
+    "linha": 2,
+    "dados": {
+      "matricula_id": "M0002",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "520",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 3,
+    "dados": {
+      "matricula_id": "M0003",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "530",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 4,
+    "dados": {
+      "matricula_id": "M0004",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "540",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 5,
+    "dados": {
+      "matricula_id": "M0005",
+      "curso_id": "C999",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "550",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "REFERENCE"
+    ]
+  },
+  {
+    "linha": 6,
+    "dados": {
+      "matricula_id": "M0006",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "560",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 7,
+    "dados": {
+      "matricula_id": "M0007",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "570",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 8,
+    "dados": {
+      "matricula_id": "M0008",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "580",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 9,
+    "dados": {
+      "matricula_id": "M0009",
+      "curso_id": "C001",
+      "unidade_id": "U999",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "590",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "REFERENCE"
+    ]
+  },
+  {
+    "linha": 10,
+    "dados": {
+      "matricula_id": "M0010",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "600",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 11,
+    "dados": {
+      "matricula_id": "M0011",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "610",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 12,
+    "dados": {
+      "matricula_id": "M0012",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "620",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 13,
+    "dados": {
+      "matricula_id": "M0013",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "630",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 14,
+    "dados": {
+      "matricula_id": "M0014",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "640",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 15,
+    "dados": {
+      "matricula_id": "M0015",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "650",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 16,
+    "dados": {
+      "matricula_id": "M0016",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-02-30",
+      "status": "ATIVA",
+      "valor": "660",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "TYPE"
+    ]
+  },
+  {
+    "linha": 17,
+    "dados": {
+      "matricula_id": "M0017",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "670",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 18,
+    "dados": {
+      "matricula_id": "M0018",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "680",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 19,
+    "dados": {
+      "matricula_id": "M0019",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "690",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 20,
+    "dados": {
+      "matricula_id": "M0020",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "700",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 21,
+    "dados": {
+      "matricula_id": "M0021",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "710",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 22,
+    "dados": {
+      "matricula_id": "M0022",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "-10",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "RANGE"
+    ]
+  },
+  {
+    "linha": 23,
+    "dados": {
+      "matricula_id": "M0023",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "730",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 24,
+    "dados": {
+      "matricula_id": "M0024",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "740",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 25,
+    "dados": {
+      "matricula_id": "M0025",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "750",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 26,
+    "dados": {
+      "matricula_id": "M0026",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "760",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 27,
+    "dados": {
+      "matricula_id": "M0027",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "770",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 28,
+    "dados": {
+      "matricula_id": "M0028",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "780",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 29,
+    "dados": {
+      "matricula_id": "M0029",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "790",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 30,
+    "dados": {
+      "matricula_id": "M0030",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "800",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 31,
+    "dados": {
+      "matricula_id": "M0031",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "INDEFINIDO",
+      "valor": "810",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "ALLOWED"
+    ]
+  },
+  {
+    "linha": 32,
+    "dados": {
+      "matricula_id": "M0032",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "820",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 33,
+    "dados": {
+      "matricula_id": "M0033",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "830",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 34,
+    "dados": {
+      "matricula_id": "M0034",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "840",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 35,
+    "dados": {
+      "matricula_id": "M0035",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "850",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 36,
+    "dados": {
+      "matricula_id": "M0036",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "860",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 37,
+    "dados": {
+      "matricula_id": "M0037",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "870",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 38,
+    "dados": {
+      "matricula_id": "M0038",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "880",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 39,
+    "dados": {
+      "matricula_id": "M0039",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "890",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 40,
+    "dados": {
+      "matricula_id": "M0040",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "900",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 41,
+    "dados": {
+      "matricula_id": "M0001",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "910",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "DUPLICATE"
+    ]
+  },
+  {
+    "linha": 42,
+    "dados": {
+      "matricula_id": "M0042",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "920",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 43,
+    "dados": {
+      "matricula_id": "M0043",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "930",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 44,
+    "dados": {
+      "matricula_id": "M0044",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "940",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 45,
+    "dados": {
+      "matricula_id": "M0045",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "950",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 46,
+    "dados": {
+      "matricula_id": "M0046",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "960",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 47,
+    "dados": {
+      "matricula_id": "M0047",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "970",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 48,
+    "dados": {
+      "matricula_id": "M0048",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "980",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 49,
+    "dados": {
+      "matricula_id": "M0049",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "990",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 50,
+    "dados": {
+      "matricula_id": "M0050",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1000",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 51,
+    "dados": {
+      "matricula_id": "M0051",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1010",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 52,
+    "dados": {
+      "matricula_id": "M0052",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1020",
+      "bolsa": "talvez",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "TYPE"
+    ]
+  },
+  {
+    "linha": 53,
+    "dados": {
+      "matricula_id": "M0053",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1030",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 54,
+    "dados": {
+      "matricula_id": "M0054",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1040",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 55,
+    "dados": {
+      "matricula_id": "M0055",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1050",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 56,
+    "dados": {
+      "matricula_id": "M0056",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1060",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 57,
+    "dados": {
+      "matricula_id": "M0057",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1070",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 58,
+    "dados": {
+      "matricula_id": "M0058",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1080",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 59,
+    "dados": {
+      "matricula_id": "M0059",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1090",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 60,
+    "dados": {
+      "matricula_id": "M0060",
+      "curso_id": "",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1100",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "REQUIRED"
+    ]
+  },
+  {
+    "linha": 61,
+    "dados": {
+      "matricula_id": "M0061",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1110",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 62,
+    "dados": {
+      "matricula_id": "M0062",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1120",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 63,
+    "dados": {
+      "matricula_id": "M0063",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1130",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 64,
+    "dados": {
+      "matricula_id": "M0064",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1140",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 65,
+    "dados": {
+      "matricula_id": "M0065",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1150",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 66,
+    "dados": {
+      "matricula_id": "M0066",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1160",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 67,
+    "dados": {
+      "matricula_id": "M0067",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1170",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 68,
+    "dados": {
+      "matricula_id": "M0068",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1180",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 69,
+    "dados": {
+      "matricula_id": "M0069",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1190",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 70,
+    "dados": {
+      "matricula_id": "M0070",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1200",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 71,
+    "dados": {
+      "matricula_id": "M0071",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "indefinido",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "TYPE"
+    ]
+  },
+  {
+    "linha": 72,
+    "dados": {
+      "matricula_id": "M0072",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1220",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 73,
+    "dados": {
+      "matricula_id": "M0073",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1230",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 74,
+    "dados": {
+      "matricula_id": "M0074",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1240",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 75,
+    "dados": {
+      "matricula_id": "M0075",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1250",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 76,
+    "dados": {
+      "matricula_id": "M0076",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1260",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 77,
+    "dados": {
+      "matricula_id": "M0077",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1270",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 78,
+    "dados": {
+      "matricula_id": "M0078",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1280",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 79,
+    "dados": {
+      "matricula_id": "M0079",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1290",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 80,
+    "dados": {
+      "matricula_id": "M0080",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1300",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 81,
+    "dados": {
+      "matricula_id": "M0081",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1310",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 82,
+    "dados": {
+      "matricula_id": "M0082",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1320",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 83,
+    "dados": {
+      "matricula_id": "M0083",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1330",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 84,
+    "dados": {
+      "matricula_id": "M0084",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1340",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 85,
+    "dados": {
+      "matricula_id": "M0085",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1350",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 86,
+    "dados": {
+      "matricula_id": "M0086",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1360",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 87,
+    "dados": {
+      "matricula_id": "M0087",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1370",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 88,
+    "dados": {
+      "matricula_id": "M0088",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1380",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 89,
+    "dados": {
+      "matricula_id": "M0089",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1390",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 90,
+    "dados": {
+      "matricula_id": "M0090",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1400",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 91,
+    "dados": {
+      "matricula_id": "M0091",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1410",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 92,
+    "dados": {
+      "matricula_id": "M0092",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1420",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 93,
+    "dados": {
+      "matricula_id": "M0093",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1430",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 94,
+    "dados": {
+      "matricula_id": "M0094",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1440",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 95,
+    "dados": {
+      "matricula_id": "M0095",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1450",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 96,
+    "dados": {
+      "matricula_id": "M0096",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1460",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 97,
+    "dados": {
+      "matricula_id": "M0097",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1470",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 98,
+    "dados": {
+      "matricula_id": "M0098",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1480",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 99,
+    "dados": {
+      "matricula_id": "M0099",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1490",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 100,
+    "dados": {
+      "matricula_id": "ERRADO",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1500",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE",
+      "PATTERN"
+    ]
+  },
+  {
+    "linha": 101,
+    "dados": {
+      "matricula_id": "M0101",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1510",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 102,
+    "dados": {
+      "matricula_id": "M0102",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1520",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 103,
+    "dados": {
+      "matricula_id": "M0103",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1530",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 104,
+    "dados": {
+      "matricula_id": "M0104",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1540",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 105,
+    "dados": {
+      "matricula_id": "M0105",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1550",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 106,
+    "dados": {
+      "matricula_id": "M0106",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1560",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 107,
+    "dados": {
+      "matricula_id": "M0107",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1570",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 108,
+    "dados": {
+      "matricula_id": "M0108",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1580",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 109,
+    "dados": {
+      "matricula_id": "M0109",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1590",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 110,
+    "dados": {
+      "matricula_id": "M0110",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1600",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 111,
+    "dados": {
+      "matricula_id": "M0111",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1610",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 112,
+    "dados": {
+      "matricula_id": "M0112",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1620",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 113,
+    "dados": {
+      "matricula_id": "M0113",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1630",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 114,
+    "dados": {
+      "matricula_id": "M0114",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1640",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 115,
+    "dados": {
+      "matricula_id": "M0115",
+      "curso_id": "C002",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1650",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 116,
+    "dados": {
+      "matricula_id": "M0116",
+      "curso_id": "C003",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1660",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 117,
+    "dados": {
+      "matricula_id": "M0117",
+      "curso_id": "C001",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1670",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 118,
+    "dados": {
+      "matricula_id": "M0118",
+      "curso_id": "C002",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1680",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 119,
+    "dados": {
+      "matricula_id": "M0119",
+      "curso_id": "C003",
+      "unidade_id": "U002",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1690",
+      "bolsa": "false",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  },
+  {
+    "linha": 120,
+    "dados": {
+      "matricula_id": "M0120",
+      "curso_id": "C001",
+      "unidade_id": "U001",
+      "data_matricula": "2026-12-01",
+      "status": "ATIVA",
+      "valor": "1700",
+      "bolsa": "true",
+      "origem_nova": "teste"
+    },
+    "motivos": [
+      "BLOQUEIO_LOTE"
+    ]
+  }
+]
