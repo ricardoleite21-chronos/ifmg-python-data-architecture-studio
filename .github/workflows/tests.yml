@@ -20,4 +20,4 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python -m pip install -r requirements-dev.txt
-      - run: python -m pytest -q --cov=studio --cov-report=term-missing
+      - run: python -m pytest -q --cov=studio --cov-report=term-missing --cov-fail-under=100
