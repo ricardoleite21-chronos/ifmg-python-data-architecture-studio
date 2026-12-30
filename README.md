@@ -188,4 +188,4 @@ certificates/    cópia pública protegida do certificado
 - Exportações contêm os registros fornecidos. Use apenas pastas privadas para dados reais; não envie informações pessoais a repositórios.
 - O material didático original não é redistribuído; a implementação e dados demonstrativos foram produzidos especificamente para este laboratório.
 
-**Atribuição:** Projeto independente de portfólio, inspirado na formação continuada Python Avançado do IFMG. Não é produto oficial do IFMG, Databricks ou YDUQS.
+**Atribuição:** Projeto independente de portfólio, inspirado na formação continuada Python Avançado do IFMG. 
